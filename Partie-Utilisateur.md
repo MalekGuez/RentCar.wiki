@@ -1,5 +1,3 @@
-# Partie Utilisateur 
-
 L'utilisateur sera amené à créer un compte ou s'inscrire lors du lancement de l'application.
 
 Pour être administrateur, il faut soit modifier l'attribut administrateur de la table Utilisateur directement dans la base de données, ou créer un administrateur grâce à une requête.
